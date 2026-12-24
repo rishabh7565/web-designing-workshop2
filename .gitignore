@@ -1,0 +1,15 @@
+node_modules/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+*.jks
+.npmrc
+credentials.json
+service-account*.json
